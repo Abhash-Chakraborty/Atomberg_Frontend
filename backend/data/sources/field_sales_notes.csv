@@ -1,0 +1,6 @@
+observation_id,visit_date,state,channel_partner,category,product_name,sku,signal_type,urgency,field_note
+fld-001,2026-05-31,Maharashtra,Large Format Retail,Smart Ceiling Fans,Atomberg Smart Fan X1,FAN-X1-WH,install-friction,4,"Promoters spend extra time explaining regulator sync; QR setup video would reduce drop-off."
+fld-002,2026-05-28,Tamil Nadu,Dealer,Smart Ceiling Fans,Atomberg Studio Fan 2,FAN-STUDIO-2,launch-watch,4,"Early buyers love the sculpted finish but ask for better remote responsiveness in larger rooms."
+fld-003,2026-05-30,Karnataka,Dealer,Smart Locks,Atomberg Smart Lock A2,LOCK-A2,onboarding-friction,5,"Installers say guest PIN creation confuses families during first setup and causes repeat demo effort."
+fld-004,2026-05-29,West Bengal,Dealer,Water Purifiers,Atomberg PureFlow,PUR-PFLOW,upsell-opportunity,3,"High trust in water taste story. Retail teams want comparison charts showing yearly maintenance savings."
+fld-005,2026-05-27,Telangana,Distributor,Mixer Grinders,Atomberg Mixer Max Pro,MIX-PRO-750,durability-risk,4,"Service callbacks cluster around coupler wear and jar vibration for high-frequency batter users."

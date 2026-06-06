@@ -1,0 +1,5 @@
+track_id,captured_on,region,category,competitor_brand,competitor_product,pressure_type,impact,signal_summary
+cmp-001,2026-05-31,South,Smart Ceiling Fans,Havells,Glide Fan NXT,pricing-scheme,5,"Havells launched cashback bundle in Chennai and Hyderabad, increasing dealer switching risk."
+cmp-002,2026-05-29,South,Mixer Grinders,Philips,SilentMix 900,demo-positioning,4,"Retail counters repeatedly position Philips as the quieter premium option during live demos."
+cmp-003,2026-05-30,North,Smart Locks,Croma,Shield Lock X,ux-claim,4,"Croma reps emphasize easier guest access setup and calmer battery communication in modern trade."
+cmp-004,2026-05-28,East,Water Purifiers,Kent,Lite Pure 7L,claim-language,3,"Kent retailers push simple filter cost charts that make upkeep feel more predictable to families."

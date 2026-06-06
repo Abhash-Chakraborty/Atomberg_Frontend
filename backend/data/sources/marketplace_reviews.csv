@@ -1,0 +1,9 @@
+review_id,date,marketplace,brand,sku,product,category,region,rating,title,review_text
+mkt-001,2026-05-29,Amazon,Atomberg,FAN-X1-WH,Atomberg Smart Fan X1,Smart Ceiling Fans,North,2,Setup feels harder than expected,"The regulator pairing took multiple attempts and the install leaflet is too confusing for first-time users."
+mkt-002,2026-05-31,Flipkart,Atomberg,FAN-X1-WH,Atomberg Smart Fan X1,Smart Ceiling Fans,South,3,Good airflow but noisy at top speed,"Air throw is strong but there is a humming sound on boost mode after two weeks."
+mkt-003,2026-05-26,Amazon,Atomberg,LOCK-A2,Atomberg Smart Lock A2,Smart Locks,West,4,Looks premium,"The finish and app onboarding visuals are premium. Guests still get confused by temporary access setup."
+mkt-004,2026-05-28,Amazon,Atomberg,PUR-PFLOW,Atomberg PureFlow,Water Purifiers,East,5,Water tastes better,"Water tastes noticeably cleaner than our previous unit. Filter replacement instructions could be clearer."
+mkt-005,2026-05-30,Flipkart,Atomberg,MIX-PRO-750,Atomberg Mixer Max Pro,Mixer Grinders,South,2,Jar coupler wore out fast,"The coupler wore out within 45 days and grinding gets louder with tougher batters."
+mkt-006,2026-06-01,Amazon,Atomberg,LOCK-A2,Atomberg Smart Lock A2,Smart Locks,North,2,Battery alerts sound scary,"Battery notifications are too alarming, making users think the lock may stop working immediately."
+mkt-007,2026-05-27,Amazon,Atomberg,FAN-STUDIO-2,Atomberg Studio Fan 2,Smart Ceiling Fans,West,4,Design is great but remote range dips,"Beautiful premium design, but the remote sometimes misses commands from across the room."
+mkt-008,2026-05-31,Amazon,Atomberg,PUR-PFLOW,Atomberg PureFlow,Water Purifiers,North,3,Annual maintenance seems confusing,"The purifier works well, but buyers are unsure about when filters should be changed and what it costs."

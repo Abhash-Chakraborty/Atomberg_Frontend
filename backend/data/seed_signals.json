@@ -1,0 +1,30 @@
+[
+  {
+    "id": "sig-001",
+    "product": "Smart Fan X1",
+    "category": "Ceiling Fans",
+    "region": "North",
+    "channel": "E-commerce Reviews",
+    "sentiment": "negative",
+    "theme": "installation complexity",
+    "severity": 4,
+    "revenue_impact": 3,
+    "excerpt": "Regulator pairing took too long and installation instructions were confusing.",
+    "recommended_action": "Redesign installation insert and ship QR-led setup video.",
+    "date": "2026-05-29"
+  },
+  {
+    "id": "sig-002",
+    "product": "Smart Fan X1",
+    "category": "Ceiling Fans",
+    "region": "West",
+    "channel": "Retailer Notes",
+    "sentiment": "negative",
+    "theme": "stock-outs",
+    "severity": 5,
+    "revenue_impact": 5,
+    "excerpt": "High walk-ins in Pune, but premium color variant is consistently unavailable.",
+    "recommended_action": "Rebalance inventory to high-demand dealer clusters.",
+    "date": "2026-05-28"
+  }
+]

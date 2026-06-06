@@ -1,0 +1,6 @@
+note_id,reported_on,zone,city,category,sku,product_family,dealer_tier,commercial_risk,competitor_seen,note
+ret-001,2026-05-28,West,Pune,Smart Ceiling Fans,FAN-X1-WH,Atomberg Smart Fan X1,A,5,Havells bundle scheme,"Walk-ins are strong but premium matte-white stock is unavailable for the third straight weekend."
+ret-002,2026-05-29,South,Chennai,Smart Ceiling Fans,FAN-X1-WH,Atomberg Smart Fan X1,A,4,Cashback launch from Havells,"Retailers want an immediate response to cashback bundles being pushed by Havells on premium BLDC fans."
+ret-003,2026-05-27,East,Kolkata,Water Purifiers,PUR-PFLOW,Atomberg PureFlow,B,3,Local purifier brands,"Taste improvement is converting well, but dealers need sharper savings messaging versus local brands."
+ret-004,2026-05-30,North,Delhi,Smart Locks,LOCK-A2,Atomberg Smart Lock A2,A,4,Croma in modern trade,"Shoppers love the design but ask whether guest access and battery backup are simpler than Croma’s lock."
+ret-005,2026-05-26,South,Bengaluru,Mixer Grinders,MIX-PRO-750,Atomberg Mixer Max Pro,B,4,Philips low-noise demo,"Demo counters say Philips is winning quietness perception even when Atomberg performs better on power."

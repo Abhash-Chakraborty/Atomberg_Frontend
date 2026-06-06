@@ -1,0 +1,6 @@
+case_id,logged_at,region,category,sku,product_name,reason_code,units_affected,severity,technician_note
+qa-001,2026-05-30,South,Mixer Grinders,MIX-PRO-750,Atomberg Mixer Max Pro,COUPLER_WEAR,18,5,"Two batches show early coupler wear under dense batter loads; vendor QA check recommended."
+qa-002,2026-05-31,North,Smart Locks,LOCK-A2,Atomberg Smart Lock A2,LOW_BATTERY_CONFUSION,11,4,"Users interpret low-battery alerts as imminent lock failure; copy and in-app education need revision."
+qa-003,2026-05-29,West,Smart Ceiling Fans,FAN-X1-WH,Atomberg Smart Fan X1,BOOST_NOISE,9,4,"Noise complaints rise on top-speed mode after installation in larger rooms with false ceilings."
+qa-004,2026-05-28,East,Water Purifiers,PUR-PFLOW,Atomberg PureFlow,FILTER_REPLACEMENT_CONFUSION,13,3,"Returns are often avoidable; customers do not understand replacement timing or total maintenance cost."
+qa-005,2026-05-27,North,Smart Ceiling Fans,FAN-STUDIO-2,Atomberg Studio Fan 2,REMOTE_RANGE,7,3,"Remote misses commands in larger living rooms; likely placement and signal-strength education gap."
