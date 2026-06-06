@@ -1,0 +1,46 @@
+# Local tooling
+.agents/
+.codex/
+.vscode/
+.idea/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+!**/.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.venv/
+venv/
+
+# Generated backend state
+backend/data/artifacts/
+backend/data/manifest.json
+backend/data/*.db
+backend/data/*.db-*
+
+# Node and frontend build output
+node_modules/
+frontend/dist/
+*.tsbuildinfo
+
+# Logs and temporary files
+*.log
+*.pid
+*.tmp
+.cache/
+tmp/
+
+# QA captures generated during local reviews
+docs/qa/
+
+# OS files
+.DS_Store
+Thumbs.db
